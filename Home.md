@@ -87,7 +87,7 @@ automatically every hour. tweets. It also automatically detects the end of distr
 1. ツールからスクリプトを選びます。  
 ![obs_tweet17](https://github.com/tazu-yyy/obs-tweet/assets/2570904/41d89bdf-9fbf-4d3f-ac69-e345983dc95a)
 
-1. obs_tweet.pyを追加し、右側のフォームに「配信タイトル」「宣伝したいURL」「保存しておいたキーを」入れます。  
+1. obs_tweet.pyを追加し、右側のフォームに「配信タイトル」「宣伝したいURL」「保存しておいたキー」を入れます。  
 ![obs_tweet18](https://github.com/tazu-yyy/obs-tweet/assets/2570904/6629e978-8000-4142-9810-3309590cfd7e)
 
 1. 配信開始をすれば自動でツイートが開始されます。
