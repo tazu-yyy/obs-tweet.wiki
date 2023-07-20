@@ -77,8 +77,17 @@ automatically every hour. tweets. It also automatically detects the end of distr
 1. 以下webページなどが要求されますがないのでlocalhostとexample.comを入れておきます。  
 ![obs_tweet15](https://github.com/tazu-yyy/obs-tweet/assets/2570904/1366b45c-daa2-47d8-b495-6f065c16ec8f)
 
-1. クライアントIDとクライアントシークレットキーが表示されるのでメモ帳などにメモします。  
-![obs_tweet16](https://github.com/tazu-yyy/obs-tweet/assets/2570904/254483e7-7638-4943-b2bb-1554e41bb492)
+1. クライアントIDとクライアントシークレットキーが表示されますが、今回は使用しません。
 
+1. Access TokenとシークレットトークンをGenerateし、保存します。
+![obs_tweet19](https://github.com/tazu-yyy/obs-tweet/assets/2570904/b1da6320-90a5-4de0-872a-d01495b18aac)  
+![obs_tweet20](https://github.com/tazu-yyy/obs-tweet/assets/2570904/4498ed03-7f8d-42e3-9551-2aed30083683)
 
 ## OBSの設定
+1. ツールからスクリプトを選びます。  
+![obs_tweet17](https://github.com/tazu-yyy/obs-tweet/assets/2570904/41d89bdf-9fbf-4d3f-ac69-e345983dc95a)
+
+1. obs_tweet.pyを追加し、右側のフォームに「配信タイトル」「宣伝したいURL」「保存しておいたキーを」入れます。  
+![obs_tweet18](https://github.com/tazu-yyy/obs-tweet/assets/2570904/6629e978-8000-4142-9810-3309590cfd7e)
+
+1. 配信開始をすれば自動でツイートが開始されます。
