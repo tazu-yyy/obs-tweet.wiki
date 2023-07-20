@@ -29,7 +29,7 @@ https://raw.githubusercontent.com/tazu-yyy/obs-tweet/main/obs_tweet.py
 
 以下のコマンドを実行します。
 ```shell
-.\python.exe .\get-pip.py install -r .\requirements.txt
+.\python.exe .\get-pip.py install tweepy datetime
 ```
 ### Twitter Developer Portalの設定
 
