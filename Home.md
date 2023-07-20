@@ -1,13 +1,13 @@
-## obs-tweet
-### 概要
+# obs-tweet
+## 概要
 OBS（Open Broadcaster Software）の配信開始を検知して自動ツイートを行うスクリプトです。  
 デフォルト設定では配信開始時、および1時間経過するごとにツイートされます。
 
-### 必要なもの
+## 必要なもの
 * Python 3.10以上
 * pip
 
-### インストール手順
+## インストール手順
 1. Pythonのインストール  
 Pythonをインストールしていない場合は、[Python公式サイト](https://www.python.org/downloads/windows/)から最新のPython 3.xをのembedをダウンロード、展開します。  
 ![obs_tweet01](https://github.com/tazu-yyy/obs-tweet/assets/2570904/151eefa3-4925-4153-a80e-5f143f56469a)
@@ -31,7 +31,7 @@ https://raw.githubusercontent.com/tazu-yyy/obs-tweet/main/obs_tweet.py
 ```shell
 .\python.exe .\get-pip.py install tweepy datetime
 ```
-### Twitter Developer Portalの設定
+## Twitter Developer Portalの設定
 1. Twitter開発者プラットフォームにアクセス、ログインします。  
 https://developer.twitter.com/ja
 
@@ -80,4 +80,4 @@ automatically every hour. tweets. It also automatically detects the end of distr
 ![obs_tweet16](https://github.com/tazu-yyy/obs-tweet/assets/2570904/254483e7-7638-4943-b2bb-1554e41bb492)
 
 
-### OBSの設定
+## OBSの設定
