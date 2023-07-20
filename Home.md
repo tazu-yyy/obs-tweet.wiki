@@ -40,7 +40,7 @@ https://developer.twitter.com/ja
 
 1. APIの使用用途を記述します。  
 英語で記述する必要がありますが、DeepLなどの翻訳ツールを使った英語で問題ありません。
-250文字以上必要なためかさ増しした日本語が必要です。
+250文字以上必要なためかさ増しした日本語が必要です。  
 
 **例**
 ```
@@ -48,7 +48,6 @@ https://developer.twitter.com/ja
 OBSではPythonを使ったスクリプトを読み込むことができるため、OBSの配信開始イベントにフックしてPythonスクリプトを実行し、
 1時間毎に自動でツイートを行います。また、配信終了も自動で検知してスクリプトを自動で終了します。
 ```
-
 **DeepL翻訳**
 ```
 I'm thinking of using the Twitter API to create a script that periodically advertises my streaming, 
@@ -57,7 +56,7 @@ automatically every hour. tweets. It also automatically detects the end of distr
 ```
 ![obs_tweet06](https://github.com/tazu-yyy/obs-tweet/assets/2570904/556624ed-8885-43d2-9823-99e600d27109)
 
-1. ダッシュボードまで進んでCreate Projectをクリックします。  
+4. ダッシュボードまで進んでCreate Projectをクリックします。  
 ![obs_tweet07](https://github.com/tazu-yyy/obs-tweet/assets/2570904/a7929f79-2e45-492f-b3a8-a1bf9cecdf34)
 
 1. 以下適当にアプリ名などを決めていきます。適当で問題ありません。  
