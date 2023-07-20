@@ -7,7 +7,7 @@ OBS（Open Broadcaster Software）の配信開始を検知して自動ツイー�
 * Python 3.10以上
 * pip
 
-## インストール手順
+## Pythonのインストール
 1. Pythonのインストール  
 Pythonをインストールしていない場合は、[Python公式サイト](https://www.python.org/downloads/windows/)から最新のPython 3.xをのembedをダウンロード、展開します。  
 ![obs_tweet01](https://github.com/tazu-yyy/obs-tweet/assets/2570904/151eefa3-4925-4153-a80e-5f143f56469a)
