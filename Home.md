@@ -91,3 +91,5 @@ automatically every hour. tweets. It also automatically detects the end of distr
 ![obs_tweet18](https://github.com/tazu-yyy/obs-tweet/assets/2570904/6629e978-8000-4142-9810-3309590cfd7e)
 
 1. 配信開始をすれば自動でツイートが開始されます。
+
+※正しく動作しない場合スクリプトログをクリックしてエラーが表示されてないか確認してください。
