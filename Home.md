@@ -21,13 +21,13 @@ https://bootstrap.pypa.io/get-pip.py
 
 1. obs_tweet.pyをダウンロード  
 https://raw.githubusercontent.com/tazu-yyy/obs-tweet/main/obs_tweet.py  
-上のリンクを右クリックし、名前をつけてリンク先を保存。好きな場所に保存する。
+上のリンクを右クリックし、名前をつけてリンク先を保存。好きな場所に保存します。
 
 1. Pythonの設定を行う
-展開したPythonのフォルダの何もないところでShiftを押しながら右クリックをし、「PowerShellウィンドウをここで開く」を選択する  
+展開したPythonのフォルダの何もないところでShiftを押しながら右クリックをし、「PowerShellウィンドウをここで開く」を選択します。  
 ![obs_tweet04](https://github.com/tazu-yyy/obs-tweet/assets/2570904/fb372b33-24c8-4f9d-a26a-d53fbca169bb)
 
-以下のコマンドを実行する
+以下のコマンドを実行します。
 ```shell
 .\python.exe .\get-pip.py install -r .\requirements.txt
 ```
