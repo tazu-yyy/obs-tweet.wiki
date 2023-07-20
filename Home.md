@@ -32,5 +32,52 @@ https://raw.githubusercontent.com/tazu-yyy/obs-tweet/main/obs_tweet.py
 .\python.exe .\get-pip.py install tweepy datetime
 ```
 ### Twitter Developer Portalの設定
+1. Twitter開発者プラットフォームにアクセス、ログインします。  
+https://developer.twitter.com/ja
+
+1. 無料アカウントを作成を選びます。  
+![obs_tweet05](https://github.com/tazu-yyy/obs-tweet/assets/2570904/3096b2f9-d719-41fa-badb-2462ec12a502)  
+次のページではAPIの使用用途を記述します。英語で記述する必要がありますが、DeepLなどの翻訳ツールを使った英語で問題ありません。
+250文字以上必要なためかさ増しした日本語が必要です。
+
+**例**
+```
+私はTwitter APIを使って定期的に自分のストリーミングを宣伝するスクリプトを作成しようと考えています。
+OBSではPythonを使ったスクリプトを読み込むことができるため、OBSの配信開始イベントにフックしてPythonスクリプトを実行し、
+1時間毎に自動でツイートを行います。また、配信終了も自動で検知してスクリプトを自動で終了します。
+```
+
+**DeepL翻訳**
+```
+I'm thinking of using the Twitter API to create a script that periodically advertises my streaming, 
+and since OBS can load scripts using Python, I can hook into OBS's start of streaming event and run the Python script,
+automatically every hour. tweets. It also automatically detects the end of distribution and automatically terminates the script.
+```
+![obs_tweet06](https://github.com/tazu-yyy/obs-tweet/assets/2570904/556624ed-8885-43d2-9823-99e600d27109)
+
+1. ダッシュボードまで進んでCreate Projectをクリックします。  
+![obs_tweet07](https://github.com/tazu-yyy/obs-tweet/assets/2570904/a7929f79-2e45-492f-b3a8-a1bf9cecdf34)
+
+1. 以下適当にアプリ名などを決めていきます。適当で問題ありません。  
+![obs_tweet08](https://github.com/tazu-yyy/obs-tweet/assets/2570904/2bb08a28-a1c1-4376-a472-900d32a14b23)  
+![obs_tweet09](https://github.com/tazu-yyy/obs-tweet/assets/2570904/07023bb1-b7a6-432f-9269-1023466ed162)  
+![obs_tweet10](https://github.com/tazu-yyy/obs-tweet/assets/2570904/fe3de9ef-9b23-43e2-ab49-5db04f786fb4)  
+![obs_tweet11](https://github.com/tazu-yyy/obs-tweet/assets/2570904/ac1ef89c-5a5d-45f5-97f1-1afe96618d71)
+
+1. APIキーとAPIシークレットキーが表示されるのでメモ帳などに保存しておきます。紛失した場合再生成はできますが、再生成するたびに違うキーに変更されます。  
+![obs_tweet12](https://github.com/tazu-yyy/obs-tweet/assets/2570904/b94a218e-a977-43dd-9090-6ec7c40ccd51)  
+
+1. 作成したアプリのUser Authentication Settingsをクリックします。  
+![obs_tweet13](https://github.com/tazu-yyy/obs-tweet/assets/2570904/cee0fe1b-a4df-4da9-a86e-14c533022fae)  
+
+1. デフォルトでは読み込み権限のみになっているので書き込み権限も付与します。  
+![obs_tweet14](https://github.com/tazu-yyy/obs-tweet/assets/2570904/3323b1f2-bc37-43a7-b08d-bf0bf91e39d9)
+
+1. 以下webページなどが要求されますがないのでlocalhostとexample.comを入れておきます。  
+![obs_tweet15](https://github.com/tazu-yyy/obs-tweet/assets/2570904/1366b45c-daa2-47d8-b495-6f065c16ec8f)
+
+1. クライアントIDとクライアントシークレットキーが表示されるのでメモ帳などにメモします。  
+![obs_tweet16](https://github.com/tazu-yyy/obs-tweet/assets/2570904/254483e7-7638-4943-b2bb-1554e41bb492)
+
 
 ### OBSの設定
