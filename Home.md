@@ -94,6 +94,7 @@ automatically every hour. tweets. It also automatically detects the end of distr
 
 1. 配信を開始します。
 
-1. Youtube Liveなどの配信後に宣伝URLがわかる場合、「宣伝したいURL」を入力し、ツイート開始ボタンをクリックします。
+1. Youtube Liveなどの配信後に宣伝URLがわかる場合、「宣伝したいURL」を入力し、**ツイート開始ボタンをクリック**します。  
+※配信開始後に宣伝URLがわかる場合は「配信開始時に自動実行」機能は使えませんのでチェックを入れないでください。
 
 ※正しく動作しない場合スクリプトログをクリックしてエラーが表示されてないか確認してください。
