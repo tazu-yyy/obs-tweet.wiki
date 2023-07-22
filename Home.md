@@ -39,7 +39,7 @@ https://developer.twitter.com/ja
 
 3. APIの使用用途を記述します。  
 英語で記述する必要がありますが、DeepLなどの翻訳ツールを使った英語で問題ありません。
-250文字以上必要なためかさ増しした日本語が必要です。  
+250文字以上必要なためかさ増しした日本語が必要です。 <br><img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/556624ed-8885-43d2-9823-99e600d27109" width="50%"> 
 
 **例**
 ```
@@ -53,7 +53,6 @@ I'm thinking of using the Twitter API to create a script that periodically adver
 and since OBS can load scripts using Python, I can hook into OBS's start of streaming event and run the Python script,
 automatically every hour. tweets. It also automatically detects the end of distribution and automatically terminates the script.
 ```
-<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/556624ed-8885-43d2-9823-99e600d27109" width="50%">  
 
 4. ダッシュボードまで進んでCreate Projectをクリックします。<br><img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/a7929f79-2e45-492f-b3a8-a1bf9cecdf34" width="50%">
 
