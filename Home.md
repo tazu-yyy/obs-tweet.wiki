@@ -35,10 +35,10 @@ https://raw.githubusercontent.com/tazu-yyy/obs-tweet/main/obs_tweet.py
 1. Twitter開発者プラットフォームにアクセス、ログインします。  
 https://developer.twitter.com/ja
 
-1. 無料アカウントを作成を選びます。  
-![obs_tweet05](https://github.com/tazu-yyy/obs-tweet/assets/2570904/3096b2f9-d719-41fa-badb-2462ec12a502)  
+2. 無料アカウントを作成を選びます。  
+<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/3096b2f9-d719-41fa-badb-2462ec12a502" width="50%">
 
-1. APIの使用用途を記述します。  
+3. APIの使用用途を記述します。  
 英語で記述する必要がありますが、DeepLなどの翻訳ツールを使った英語で問題ありません。
 250文字以上必要なためかさ増しした日本語が必要です。  
 
@@ -54,34 +54,34 @@ I'm thinking of using the Twitter API to create a script that periodically adver
 and since OBS can load scripts using Python, I can hook into OBS's start of streaming event and run the Python script,
 automatically every hour. tweets. It also automatically detects the end of distribution and automatically terminates the script.
 ```
-![obs_tweet06](https://github.com/tazu-yyy/obs-tweet/assets/2570904/556624ed-8885-43d2-9823-99e600d27109)
+<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/556624ed-8885-43d2-9823-99e600d27109" width="50%">  
 
 4. ダッシュボードまで進んでCreate Projectをクリックします。  
-![obs_tweet07](https://github.com/tazu-yyy/obs-tweet/assets/2570904/a7929f79-2e45-492f-b3a8-a1bf9cecdf34)
+<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/a7929f79-2e45-492f-b3a8-a1bf9cecdf34" width="50%">
 
-1. 以下適当にアプリ名などを決めていきます。適当で問題ありません。  
-![obs_tweet08](https://github.com/tazu-yyy/obs-tweet/assets/2570904/2bb08a28-a1c1-4376-a472-900d32a14b23)  
-![obs_tweet09](https://github.com/tazu-yyy/obs-tweet/assets/2570904/07023bb1-b7a6-432f-9269-1023466ed162)  
-![obs_tweet10](https://github.com/tazu-yyy/obs-tweet/assets/2570904/fe3de9ef-9b23-43e2-ab49-5db04f786fb4)  
-![obs_tweet11](https://github.com/tazu-yyy/obs-tweet/assets/2570904/ac1ef89c-5a5d-45f5-97f1-1afe96618d71)
+5. 以下適当にアプリ名などを決めていきます。適当で問題ありません。  
+<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/2bb08a28-a1c1-4376-a472-900d32a14b23" width="40%">
+<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/07023bb1-b7a6-432f-9269-1023466ed162" width="40%">
+<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/fe3de9ef-9b23-43e2-ab49-5db04f786fb4" width="40%">
+<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/ac1ef89c-5a5d-45f5-97f1-1afe96618d71" width="40%">
 
-1. APIキーとAPIシークレットキーが表示されるのでメモ帳などに保存しておきます。紛失した場合再生成はできますが、再生成するたびに違うキーに変更されます。  
-![obs_tweet12](https://github.com/tazu-yyy/obs-tweet/assets/2570904/b94a218e-a977-43dd-9090-6ec7c40ccd51)  
+6. APIキーとAPIシークレットキーが表示されるのでメモ帳などに保存しておきます。紛失した場合再生成はできますが、再生成するたびに違うキーに変更されます。  
+<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/b94a218e-a977-43dd-9090-6ec7c40ccd51" width="50%">
 
-1. 作成したアプリのUser Authentication Settingsをクリックします。  
-![obs_tweet13](https://github.com/tazu-yyy/obs-tweet/assets/2570904/cee0fe1b-a4df-4da9-a86e-14c533022fae)  
+7. 作成したアプリのUser Authentication Settingsをクリックします。  
+<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/cee0fe1b-a4df-4da9-a86e-14c533022fae" width="50%">
 
-1. デフォルトでは読み込み権限のみになっているので書き込み権限も付与します。  
-![obs_tweet14](https://github.com/tazu-yyy/obs-tweet/assets/2570904/3323b1f2-bc37-43a7-b08d-bf0bf91e39d9)
+8. デフォルトでは読み込み権限のみになっているので書き込み権限も付与します。  
+<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/3323b1f2-bc37-43a7-b08d-bf0bf91e39d9" width="50%">
 
-1. 以下webページなどが要求されますがないのでlocalhostとexample.comを入れておきます。  
-![obs_tweet15](https://github.com/tazu-yyy/obs-tweet/assets/2570904/1366b45c-daa2-47d8-b495-6f065c16ec8f)
+9. 以下webページなどが要求されますがないのでlocalhostとexample.comを入れておきます。  
+<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/1366b45c-daa2-47d8-b495-6f065c16ec8f" width="50%">
 
-1. クライアントIDとクライアントシークレットキーが表示されますが、今回は使用しません。
+10. クライアントIDとクライアントシークレットキーが表示されますが、今回は使用しません。
 
-1. Access TokenとシークレットトークンをGenerateし、保存します。
-![obs_tweet19](https://github.com/tazu-yyy/obs-tweet/assets/2570904/b1da6320-90a5-4de0-872a-d01495b18aac)  
-![obs_tweet20](https://github.com/tazu-yyy/obs-tweet/assets/2570904/4498ed03-7f8d-42e3-9551-2aed30083683)
+11. Access TokenとシークレットトークンをGenerateし、保存します。
+<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/b1da6320-90a5-4de0-872a-d01495b18aac" width="50%">
+<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/4498ed03-7f8d-42e3-9551-2aed30083683" width="50%">
 
 ## OBSの設定
 1. ツールからスクリプトを選びます。  
