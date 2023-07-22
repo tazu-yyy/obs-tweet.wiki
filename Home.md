@@ -35,8 +35,7 @@ https://raw.githubusercontent.com/tazu-yyy/obs-tweet/main/obs_tweet.py
 1. Twitter開発者プラットフォームにアクセス、ログインします。  
 https://developer.twitter.com/ja
 
-2. 無料アカウントを作成を選びます。  
-<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/3096b2f9-d719-41fa-badb-2462ec12a502" width="50%">
+2. 無料アカウントを作成を選びます。<br><img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/3096b2f9-d719-41fa-badb-2462ec12a502" width="50%">
 
 3. APIの使用用途を記述します。  
 英語で記述する必要がありますが、DeepLなどの翻訳ツールを使った英語で問題ありません。
