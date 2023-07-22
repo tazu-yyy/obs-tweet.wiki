@@ -56,32 +56,21 @@ automatically every hour. tweets. It also automatically detects the end of distr
 ```
 <img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/556624ed-8885-43d2-9823-99e600d27109" width="50%">  
 
-4. ダッシュボードまで進んでCreate Projectをクリックします。  
-<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/a7929f79-2e45-492f-b3a8-a1bf9cecdf34" width="50%">
+4. ダッシュボードまで進んでCreate Projectをクリックします。<br><img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/a7929f79-2e45-492f-b3a8-a1bf9cecdf34" width="50%">
 
-5. 以下適当にアプリ名などを決めていきます。適当で問題ありません。  
-<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/2bb08a28-a1c1-4376-a472-900d32a14b23" width="40%">
-<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/07023bb1-b7a6-432f-9269-1023466ed162" width="40%">
-<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/fe3de9ef-9b23-43e2-ab49-5db04f786fb4" width="40%">
-<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/ac1ef89c-5a5d-45f5-97f1-1afe96618d71" width="40%">
+5. 以下適当にアプリ名などを決めていきます。適当で問題ありません。<br><img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/2bb08a28-a1c1-4376-a472-900d32a14b23" width="40%"><img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/07023bb1-b7a6-432f-9269-1023466ed162" width="40%"><img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/fe3de9ef-9b23-43e2-ab49-5db04f786fb4" width="40%"><img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/ac1ef89c-5a5d-45f5-97f1-1afe96618d71" width="40%">
 
-6. APIキーとAPIシークレットキーが表示されるのでメモ帳などに保存しておきます。紛失した場合再生成はできますが、再生成するたびに違うキーに変更されます。  
-<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/b94a218e-a977-43dd-9090-6ec7c40ccd51" width="50%">
+6. APIキーとAPIシークレットキーが表示されるのでメモ帳などに保存しておきます。紛失した場合再生成はできますが、再生成するたびに違うキーに変更されます。<br><img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/b94a218e-a977-43dd-9090-6ec7c40ccd51" width="50%">
 
-7. 作成したアプリのUser Authentication Settingsをクリックします。  
-<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/cee0fe1b-a4df-4da9-a86e-14c533022fae" width="50%">
+7. 作成したアプリのUser Authentication Settingsをクリックします。<br><img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/cee0fe1b-a4df-4da9-a86e-14c533022fae" width="50%">
 
-8. デフォルトでは読み込み権限のみになっているので書き込み権限も付与します。  
-<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/3323b1f2-bc37-43a7-b08d-bf0bf91e39d9" width="50%">
+8. デフォルトでは読み込み権限のみになっているので書き込み権限も付与します。<br><img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/3323b1f2-bc37-43a7-b08d-bf0bf91e39d9" width="50%">
 
-9. 以下webページなどが要求されますがないのでlocalhostとexample.comを入れておきます。  
-<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/1366b45c-daa2-47d8-b495-6f065c16ec8f" width="50%">
+9. 以下webページなどが要求されますがないのでlocalhostとexample.comを入れておきます。<br><img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/1366b45c-daa2-47d8-b495-6f065c16ec8f" width="50%">
 
 10. クライアントIDとクライアントシークレットキーが表示されますが、今回は使用しません。
 
-11. Access TokenとシークレットトークンをGenerateし、保存します。
-<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/b1da6320-90a5-4de0-872a-d01495b18aac" width="50%">
-<img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/4498ed03-7f8d-42e3-9551-2aed30083683" width="50%">
+11. Access TokenとシークレットトークンをGenerateし、保存します。<br><img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/b1da6320-90a5-4de0-872a-d01495b18aac" width="50%"><img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/4498ed03-7f8d-42e3-9551-2aed30083683" width="50%">
 
 ## OBSの設定
 1. ツールからスクリプトを選びます。  
