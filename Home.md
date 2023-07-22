@@ -87,9 +87,13 @@ automatically every hour. tweets. It also automatically detects the end of distr
 1. ツールからスクリプトを選びます。  
 ![obs_tweet17](https://github.com/tazu-yyy/obs-tweet/assets/2570904/41d89bdf-9fbf-4d3f-ac69-e345983dc95a)
 
-1. obs_tweet.pyを追加し、右側のフォームに「配信タイトル」「宣伝したいURL」「保存しておいたキー」を入れます。  
-![obs_tweet18](https://github.com/tazu-yyy/obs-tweet/assets/2570904/6629e978-8000-4142-9810-3309590cfd7e)
+1. obs_tweet.pyを追加し、右側のフォームに「配信タイトル」「保存しておいたキー」を入力します。  
+![obs_tweet21](https://github.com/tazu-yyy/obs-tweet/assets/2570904/fa95482a-78e3-42e8-9f1e-78d13fbbc0bb)
 
-1. 配信開始をすれば自動でツイートが開始されます。
+1. Twitchのように配信前からURLがわかる場合、「宣伝したいURL」を入力します。配信開始と同時に自動でツイート機能を実行したい場合は「配信開始時に自動実行」にチェックを入れます。
+
+1. 配信を開始します。
+
+1. Youtube Liveなどの配信後に宣伝URLがわかる場合、「宣伝したいURL」を入力し、ツイート開始ボタンをクリックします。
 
 ※正しく動作しない場合スクリプトログをクリックしてエラーが表示されてないか確認してください。
