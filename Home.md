@@ -74,6 +74,9 @@ automatically every hour. tweets. It also automatically detects the end of distr
 1. ツールからスクリプトを選びます。  
 ![obs_tweet17](https://github.com/tazu-yyy/obs-tweet/assets/2570904/41d89bdf-9fbf-4d3f-ac69-e345983dc95a)
 
+1. Pythonの設定タブを選択し、上でインストールしたPythonのフォルダを選択します  
+![python](https://github.com/tazu-yyy/obs-tweet/assets/2570904/fc29f011-8492-42d1-8064-f77e1d6f209f)
+
 1. obs_tweet.pyを追加し、右側のフォームに「配信タイトル」「保存しておいたキー」を入力します。  
 ![obs_tweet21](https://github.com/tazu-yyy/obs-tweet/assets/2570904/fa95482a-78e3-42e8-9f1e-78d13fbbc0bb)
 
