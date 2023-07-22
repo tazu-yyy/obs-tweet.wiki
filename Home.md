@@ -54,7 +54,7 @@ and since OBS can load scripts using Python, I can hook into OBS's start of stre
 automatically every hour. tweets. It also automatically detects the end of distribution and automatically terminates the script.
 ```
 
-4. ダッシュボードまで進んでCreate Projectをクリックします。<br><img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/a7929f79-2e45-492f-b3a8-a1bf9cecdf34" width="50%">
+4. ダッシュボードまで進んでCreate Projectをクリックします。<br><img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/a7929f79-2e45-492f-b3a8-a1bf9cecdf34" width="432px">
 
 5. 以下適当にアプリ名などを決めていきます。適当で問題ありません。<br><img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/2bb08a28-a1c1-4376-a472-900d32a14b23" width="40%"><img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/07023bb1-b7a6-432f-9269-1023466ed162" width="40%"><img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/fe3de9ef-9b23-43e2-ab49-5db04f786fb4" width="40%"><img src="https://github.com/tazu-yyy/obs-tweet/assets/2570904/ac1ef89c-5a5d-45f5-97f1-1afe96618d71" width="40%">
 
