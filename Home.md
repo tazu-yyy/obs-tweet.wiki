@@ -4,11 +4,11 @@ OBS（Open Broadcaster Software）の配信開始を検知して自動ツイー�
 デフォルト設定では配信開始時、および1時間経過するごとにツイートされます。
 
 ## 必要なもの
-* Python 3.10以上
+* Python 3.11系（3.12で動かない可能性あり）
 * pip
 
-## Pythonのインストールとスクリプトのダウンロード
-1. Pythonのインストール  
+## Python 3.11のインストールとスクリプトのダウンロード
+1. Python 3.11.xのインストール  （**3.12.0など、3.11系以外では動かない可能性があります**）  
 Pythonをインストールしていない場合は、[Python公式サイト](https://www.python.org/downloads/windows/)から最新のPython 3.xをのembedをダウンロード、展開します。  
 ![obs_tweet01](https://github.com/tazu-yyy/obs-tweet/assets/2570904/151eefa3-4925-4153-a80e-5f143f56469a)
 ![obs_tweet02](https://github.com/tazu-yyy/obs-tweet/assets/2570904/92428261-e25c-4825-b785-2570485a55d4)
